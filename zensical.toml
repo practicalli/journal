@@ -29,6 +29,12 @@ site_author = "Johnny Rocket"
 # Read more: https://zensical.org/docs/setup/basics/#site_url
 site_url = "https://practical.li/journal"
 
+# Set to include Repository section in site header
+repo_url = "https://github.com/practicalli/journal"
+
+# Define name of repository (default: uses provider name, e.g. GitHub)
+repo_name = "practicalli/journal"
+
 # The copyright notice appears in the page footer and can contain an HTML
 # fragment.
 #
@@ -133,13 +139,13 @@ features = [
     # will generate an edit button for the page. This works for common
     # repository hosting services.
     # https://zensical.org/docs/setup/repository/#content-actions
-    #"content.action.edit",
+    "content.action.edit",
 
     # If you have a repository configured and turn on this feature, Zensical
     # will generate a button that allows the user to view the Markdown
     # code for the current page.
     # https://zensical.org/docs/setup/repository/#content-actions
-    #"content.action.view",
+    "content.action.view",
 
     # Code annotations allow you to add an icon with a tooltip to your
     # code blocks to provide explanations at crucial points.

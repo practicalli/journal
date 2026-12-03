@@ -43,3 +43,4 @@
 - build(make): 🔧 update latest practicalli tasks for zensical static site generator
 - ci(docs): ⬆️ update uv to 10.3.3 release
 - docs(frontmatter): ✏️ update all posts to use date: created: updated: structure
+- build(zensical): 🔧 enabled github header and edit/read icon feature
