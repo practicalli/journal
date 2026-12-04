@@ -45,3 +45,4 @@
 - docs(frontmatter): ✏️ update all posts to use date: created: updated: structure
 - build(zensical): 🔧 enabled github header and edit/read icon feature
 - build(zensical): 🔧 added practicalli.css theme using catppuccin colors
+- ci(zensical): ⬆️ setup-uv action v10.4.2
