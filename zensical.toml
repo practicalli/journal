@@ -73,8 +73,7 @@ nav = [
 # The path provided should be relative to the "docs_dir".
 #
 # Read more: https://zensical.org/docs/customization/#additional-css
-#
-#extra_css = ["assets/stylesheets/extra.css"]
+extra_css = ["assets/stylesheets/practicalli.css"]
 
 # With the `extra_javascript` option you can add your own JavaScript to your
 # project to customize the behavior according to your needs.
@@ -88,9 +87,6 @@ nav = [
 # Section for configuring theme options
 # ----------------------------------------------------------------------------
 [project.theme]
-# https://jonathan343.github.io/catppuccin-zensical/
-name = "catppuccin"
-
 # change this to "classic" to use the traditional Material for MkDocs look.
 # variant = "classic"
 
@@ -291,23 +287,34 @@ features = [
 # Read more:
 # - https://zensical.org/docs/setup/colors/
 # ----------------------------------------------------------------------------
+# Palette toggle for automatic mode
 [[project.theme.palette]]
+media = "(prefers-color-scheme)"
+toggle.icon = "lucide/sun-moon"
+toggle.name = "Switch to dark mode"
+
+# Palette toggle for dark mode
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
 scheme = "catppuccin-mocha"
 primary = "custom"
 accent = "custom"
 toggle.icon = "lucide/moon"
-toggle.name = "Switch to Macchiato"
+toggle.name = "Switch to Latte"
 
+# Palette toggle for light mode
 [[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
 scheme = "catppuccin-latte"
 primary = "custom"
 accent = "custom"
 toggle.icon = "lucide/sun"
-toggle.name = "Switch to Mocha"
+toggle.name = "Switch to System Preference"
+
 
 [project.theme.icon]
 logo = "lucide/notebook-pen"
-repo = "lucide/notebook-pen"
+repo = "fontawesome/brands/github"
 
 # ----------------------------------------------------------------------------
 # In the "font" subsection you can configure the fonts used. By default, fonts
