@@ -43,8 +43,6 @@ nav = [
   { "RSS feed (updated)" = "feed_rss_updated.xml" }, # posts by updated date
   # { "JSON feed (latest)" = "feed_json_created.json" },
   # { "JSON feed (updated)" = "feed_json_updated.json" },
-
-  # { "Zensical Tips" = "https://practical.li/zensical-tips/" },
 ]
 
 # -- Customise Site
@@ -58,7 +56,6 @@ extra_css = ["assets/stylesheets/practicalli.css"]
 
 # ----------------------------------------------------------------------------
 # Theme options
-# ----------------------------------------------------------------------------
 [project.theme]
 # Configure header logo for project -  https://zensical.org/docs/setup/logo-and-icons
 # file path relative to "docs_dir"
@@ -75,6 +72,7 @@ homepage = "https://practical.li"
 # The path is relative to the "docs_dir".
 favicon = "assets/images/practicalli-logo.png"
 
+# ----------------------------------------------------------------------------
 # Zensical feature toggles to change the behavior of the documentation site.
 features = [
     # User can dismiss the announcement bar in header
@@ -154,22 +152,22 @@ features = [
     # Show page table of contents as part of navigation sidebar (rather than separate sidebar)
     #"toc.integrate",
 ]
+# ----------------------------------------------------------------------------
+
+# ----------------------------------------------------------------------------
+# Themes and Icons
 
 # Site logo (header)
 # logo = "assets/logo.png"
 
 # [project.theme.icon]
-# logo = "lucide/smile"  # site logo (body) ???
-
+# logo = "lucide/smile"
 
 # Font Family for generated site (Google Fonts)j
 [project.theme.font]
 text = "Ubuntu"
 code = "Ubuntu Mono"
 
-
-
-# ---
 # A light and dark Catppuccin palette
 [[project.theme.palette]]               # Palette toggle for automatic mode
 media = "(prefers-color-scheme)"
@@ -199,11 +197,9 @@ logo = "lucide/notebook-pen"
 # repo = "fontawesome/brands/github"
 # previous = "fontawesome/solid/angle-left"
 # next = "fontawesome/solid/angle-right"
-# ---
+# ----------------------------------------------------------------------------
 
-
-
-
+# ----------------------------------------------------------------------------
 # Custom Admonition icons
 [project.theme.icon.admonition]
 note = "fontawesome/solid/pencil"
@@ -218,10 +214,53 @@ danger = "fontawesome/solid/skull"
 bug = "fontawesome/solid/robot"
 example = "fontawesome/solid/flask"
 quote = "fontawesome/solid/quote-left"
+# ----------------------------------------------------------------------------
 
-# Zensical supports multiple language sites and a language selector
-# The default language is "en" (English).
-# language = "en"
+# ----------------------------------------------------------------------------
+# Social Icon links in footer of website
+[[project.extra.social]]
+icon = "fontawesome/brands/github"
+link = "https://github.com/practicalli/journal"
+[[project.extra.social]]
+icon = "material/web"
+link = "https://practical.li/"
+[[project.extra.social]]
+icon = "fontawesome/brands/linkedin"
+link = "https://www.linkedin.com/in/jr0cket/"
+[[project.extra.social]]
+icon = "fontawesome/brands/slack"
+link = "https://clojurians.slack.com/messages/practicalli"
+[[project.extra.social]]
+icon = "fontawesome/brands/mastodon"
+link = "https://mastodon.social/@practicalli_johnny"
+[[project.extra.social]]
+icon = "fontawesome/brands/github"
+link = "https://github.com/practicalli"
+[[project.extra.social]]
+icon = "fontawesome/brands/docker"
+link = "https://hub.docker.com/u/practicalli"
+# ----------------------------------------------------------------------------
+
+# ----------------------------------------------------------------------------
+# Social Cards
+[project.plugins.social]
+# cards_layout_options = { font_family = "Ubuntu" } # uses site font by default
+# ----------------------------------------------------------------------------
+
+# ----------------------------------------------------------------------------
+# Enable tags on pages
+# Include one or more `tags:` in the frontmatter of a page
+[project.plugins.tags]
+
+# ----------------------------------------------------------------------------
+
+# ----------------------------------------------------------------------------
+# Website Analytics Tracking
+[project.extra.analytics]
+provider = "google"
+property = "G-Q920HX310C"
+# ----------------------------------------------------------------------------
+
 
 # ----------------------------------------------------------------------------
 # Blog Support (blog, rss, social)
@@ -269,54 +308,9 @@ length = 100                          # articles to include (Default 20)
 [project.plugins.rss.date_from_meta]
 as_creation = "date.created"
 as_update = "date.updated"
-
-
-# ----------------------------------------------------------------------------
-# Social Icons and links in footer of website
-[[project.extra.social]]
-icon = "fontawesome/brands/github"
-link = "https://github.com/practicalli/journal"
-[[project.extra.social]]
-icon = "material/web"
-link = "https://practical.li/"
-[[project.extra.social]]
-icon = "fontawesome/brands/linkedin"
-link = "https://www.linkedin.com/in/jr0cket/"
-[[project.extra.social]]
-icon = "fontawesome/brands/slack"
-link = "https://clojurians.slack.com/messages/practicalli"
-[[project.extra.social]]
-icon = "fontawesome/brands/mastodon"
-link = "https://mastodon.social/@practicalli_johnny"
-[[project.extra.social]]
-icon = "fontawesome/brands/github"
-link = "https://github.com/practicalli"
-[[project.extra.social]]
-icon = "fontawesome/brands/docker"
-link = "https://hub.docker.com/u/practicalli"
 # ----------------------------------------------------------------------------
 
 # ----------------------------------------------------------------------------
-# Social Cards
-[project.plugins.social]
-# cards_layout_options = { font_family = "Ubuntu" } # uses site font by default
-# ----------------------------------------------------------------------------
-
-# ----------------------------------------------------------------------------
-# Enable tags on pages
-# Include one or more `tags:` in the frontmatter of a page
-[project.plugins.tags]
-
-# ----------------------------------------------------------------------------
-
-# ----------------------------------------------------------------------------
-# Website Analytics Tracking
-[project.extra.analytics]
-provider = "google"
-property = "G-Q920HX310C"
-# ----------------------------------------------------------------------------
-
-
 # Default plugins
 [project.markdown_extensions]
 abbr = {}
@@ -348,3 +342,4 @@ pymdownx.tabbed.alternate_style = true
 pymdownx.tabbed.combine_header_slug = true
 pymdownx.tasklist.custom_checkbox = true
 pymdownx.tilde = {}
+# ----------------------------------------------------------------------------
