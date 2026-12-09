@@ -11,6 +11,14 @@ A series of articles covering a practical approach to software development pract
 ╚═╝     ╚═╝  ╚═╝╚═╝  ╚═╝ ╚═════╝   ╚═╝   ╚═╝ ╚═════╝╚═╝  ╚═╝╚══════╝╚══════╝╚═╝
 ```
 
+## Creative commons license
+
+<div style="width:95%; margin:auto;">
+  <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a>
+  This work is licensed under a Creative Commons Attribution 4.0 ShareAlike License (including images & stylesheets).
+</div>
+
+
 ## Sponsor Practicalli
 
 [![Sponsor Practicalli via GitHub](https://raw.githubusercontent.com/practicalli/graphic-design/live/buttons/practicalli-github-sponsors-button.png)](https://github.com/sponsors/practicalli-johnny/)
@@ -34,58 +42,42 @@ A review of the change will be carried out by the Practicalli team and the PR me
 
 The Publish Book GitHub action will run when PR's are merged into main (or the Practicalli team pushes changes to the default branch).
 
-Publish book workflow installs Material for MkDocs version 9
-
 
 ## Local development
 
-Install the Python3 Pip package manager using the Debian package manager:
+Zensical can be installed locally via vu or pip.  Practicalli uses uv and installs Zensical as a tool for simplicity.
+
+CLI Commands are wrapped in tasks defined within the `Makefile`, providing a simpler and consistent user experience.
+
+[Zensical - Practcialli Engineering Playbook](https://practical.li/engineering-playbook/technical-writing/static-site/zensical/)
+
+Clone the repository and change into the root of the project.
 
 ```shell
-apt install python3-pip pipx
+git clone https://github.com/practicalli/clojure-ai
 ```
 
-Create and activate a python virtual environment
+Install Zensical as a tool using `uv` (updating if there is a new version).
 
 ```shell
-python -m venv ~/venv/ && source ~/venv/bin/activate
+make docs-install
 ```
 
-Use pip3 to install mkdocs-material, along with the plugins used by the Practicalli site (plugins are also installed in the GitHub Action workflow)
+Or use the uv command:
 
 ```shell
-pip3 install mkdocs-material mkdocs-callouts mkdocs-glightbox mkdocs-git-revision-date-localized-plugin mkdocs-redirects mkdocs-rss-plugin pillow cairosvg
+uv tool install zensical --upgrade
 ```
 
-> pillow and cairosvg python packages are required for [Social Cards](https://squidfunk.github.io/mkdocs-material/setup/setting-up-social-cards/)
 
-
-MacOSX has not been tested, although it is assumed homebrew approach is the most likely to work.
-
-```shell
-brew install python@3.12
-```
-
----
-
-Fork the GitHub repository and clone that fork to your computer,
-
-```shell
-git clone https://github.com/<your-github-account>/<repository>.git
-```
-
-Run a local server from the root of the cloned project
+Build the website and serve locally at [http://localhost:8000](http://localhost:7777)
 
 ```shell
 make docs
 ```
 
-The website will open at <http://localhost:8000>
-
-If making smaller changes, then only rebuild the content that changes, speeding up the local development process
+Or use the zensical command:
 
 ```shell
-make docs-changed
+zensical serve --dev-addr localhost:7777
 ```
-
-> NOTE: navigation changes may not be correctly reflected without reloading the page in the web browser or carrying out a full `make docs` build
