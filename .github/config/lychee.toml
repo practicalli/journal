@@ -17,7 +17,7 @@ scheme = ["https"]
 # Website timeout from connect to response finished.
 timeout = 10
 
- File to read and write cookies
+# File to read and write cookies
 # cookie_jar = "cookie-jar"
 
 # Number of threads to utilize.
@@ -57,7 +57,12 @@ exclude = ['^https://(www\.)?linkedin\.com',
            '^https://web\.archive\.org/web/']
 
 # Exclude these filesystem paths from getting checked.
-exclude_path = ["mkdocs.yml", "assets", "overrides", "includes", ".github", ".git", "zensical.toml"]
+exclude_path = ["(^|/).git/",
+                "(^|/).github/",
+                "(^|/)assets/",
+                "(^|/)includes/",
+                "(^|/)overrides/",
+                "zensical.toml"]
 
 # Exclude all private IPs from checking.
 # Equivalent to setting `exclude_private`, `exclude_link_local`, and

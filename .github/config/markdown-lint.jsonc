@@ -57,7 +57,7 @@
   // MD010/no-hard-tabs - Hard tabs
   "MD010": {
     // Include code blocks
-    "ignore_code_blocks": false,
+    "code_blocks": true,
     // Fenced code languages to ignore
     "ignore_code_languages": [
       "make",
