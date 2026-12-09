@@ -13,7 +13,6 @@ on:
       - 'docs/**'
       - 'includes/**'
       - 'overrides/**'
-      - 'mkdocs.yaml'
       - 'zensical.toml'
     branches:
       - main
@@ -35,6 +34,7 @@ jobs:
       - run: echo "🐧 Job running on ${{ runner.os }} server"
       - run: echo "🐙 Using ${{ github.ref }} branch from ${{ github.repository }} repository"
 
+      - uses: actions/configure-pages@v6
       - uses: actions/checkout@v7
       - run: echo "🐙 ${{ github.repository }} repository checkout to the CI runner, default depth=1"
 
@@ -47,12 +47,15 @@ jobs:
           enable-cache: "auto"
       - name: "Python version to the logs"
         run: echo "Version of Python available $(python --version)"
-      - run: echo "Running Zensical Static Site Generator with Catppuccin theme"
-      - run: uvx --with catppuccin-zensical zensical build
+      - run: echo "Running Zensical Static Site Generator"
+      - run: uvx zensical build --clean
+
       - uses: actions/upload-pages-artifact@v5
         with:
           path: site
       - uses: actions/deploy-pages@v5
+        id: deployment
+
 
       # Summary
       - run: echo "🎨 built and published Zensical website"
