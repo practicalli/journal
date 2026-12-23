@@ -57,8 +57,8 @@ extra_css = ["assets/stylesheets/practicalli.css"]
 # ----------------------------------------------------------------------------
 # Theme options
 [project.theme]
-# Configure header logo for project -  https://zensical.org/docs/setup/logo-and-icons
-# file path relative to "docs_dir"
+
+# Project Logo: relative to "docs_dir"
 logo = "assets/images/practicalli-logo.png"
 
 # Header logo link URL (default: `site_url`)
