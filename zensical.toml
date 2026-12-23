@@ -15,7 +15,7 @@ site_name = "Practicalli Journal"
 site_description = "Journal entries for Practicalli personal journal, Clojurists Together reports and 100 days of code"
 
 # Used in the HTML head element.
-site_author = "Johnny Rocket"
+site_author = "Practicalli Johnny"
 
 # Copyright notice in page footer (can contain an HTML)
 copyright = """
