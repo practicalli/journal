@@ -10,6 +10,7 @@ A series of articles covering a practical approach to software development pract
 ██║     ██║  ██║██║  ██║╚██████╗   ██║   ██║╚██████╗██║  ██║███████╗███████╗██║
 ╚═╝     ╚═╝  ╚═╝╚═╝  ╚═╝ ╚═════╝   ╚═╝   ╚═╝ ╚═════╝╚═╝  ╚═╝╚══════╝╚══════╝╚═╝
 ```
+> [Ascii Art Generator](https://patorjk.com/software/taag/#p=display&f=ANSI%20Shadow&t=Practicalli%205)
 
 ## Creative commons license
 
@@ -54,7 +55,7 @@ CLI Commands are wrapped in tasks defined within the `Makefile`, providing a sim
 Clone the repository and change into the root of the project.
 
 ```shell
-git clone https://github.com/practicalli/clojure-ai
+git clone https://github.com/practicalli/journal
 ```
 
 Install Zensical as a tool using `uv` (updating if there is a new version).
@@ -70,7 +71,7 @@ uv tool install zensical --upgrade
 ```
 
 
-Build the website and serve locally at [http://localhost:8000](http://localhost:7777)
+Build the website and serve locally at [http://localhost:7777](http://localhost:7777)
 
 ```shell
 make docs
